@@ -1,10 +1,16 @@
 # atlas-111-pulp-bendr
 
-Pure-DSP pitch/formant shifter + spectral freeze + pitched feedback delay with native GPU editor
+**Held syllable** · Shift pitch and hold a vocal fragment.
+
+![Atlas 111 Held syllable CLAP editor with Pitch, Formant, Freeze and Echo controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [danielraffel/pulp-bendr](https://github.com/danielraffel/pulp-bendr) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Pure-DSP pitch/formant shifter + spectral freeze + pitched feedback delay with native GPU editor
 
 ## Download (Linux & macOS CLAP)
 
